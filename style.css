@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro", Inter, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(20px);
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 32px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.search {
+  width: 140px;
+  height: 28px;
+  border-radius: 20px;
+  background: #111;
+}
+
+.bag {
+  background: #111;
+  border: none;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 600;
+}
+
+.hero p {
+  opacity: 0.7;
+}
+
+.hero-buttons {
+  margin-top: 24px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  margin: 0 6px;
+}
+
+.primary {
+  background: #fff;
+  color: #000;
+}
+
+.secondary {
+  border: 1px solid #444;
+  color: #fff;
+}
+
+.section {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.card {
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.05);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.black {
+  background: #111;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.black ul {
+  list-style: none;
+  padding: 0;
+}
+
+.black li {
+  opacity: 0.8;
+  margin: 8px 0;
+}
+
+.contact {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.pill {
+  padding: 12px 20px;
+  background: #111;
+  border-radius: 999px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer {
+  padding: 40px;
+  text-align: center;
+  opacity: 0.5;
+}
